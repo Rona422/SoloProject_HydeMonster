@@ -1,0 +1,17 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8ac123aa020524547b8050ddc2802a92, type: 3}
+  m_Name: StartScreenBGM
+  m_EditorClassIdentifier: Assembly-CSharp::BgmDef
+  clip: {fileID: 8300000, guid: a9015c15f1c19384384e228d0a0acb49, type: 3}
+  volume: 1
+  loop: 1
